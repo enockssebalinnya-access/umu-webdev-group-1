@@ -1,0 +1,114 @@
+h1{
+    color: darkgreen;
+    text-align: center;
+    padding: 20px;
+    font-size: 70px;
+}
+.nav-menu {
+    display: flex;
+    gap: 20px;
+}
+.nav-link {
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px 10px;
+    background-color: #ffff00;
+    border: 2px solid #000;
+    border-radius: 5px;
+}
+.nav-link:hover {
+    background-color: #ffcc00;
+}
+.one{
+    font-size: 20px;
+}
+footer{
+    color: red;
+}
+#two{
+    display: inline-block;
+    text-align: center;
+    width: 300px;
+    height: 200px;
+    padding-left: 350px;
+}
+body{
+    background-image: url(bg.jpeg);
+    border: solid 5px greenyellow;
+}
+.one{
+    color: white;
+}
+h2{
+    color: greenyellow;
+}
+#two:hover{
+        transform: rotate(180deg);
+}
+.product-section {
+    margin: 30px 0;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+.product-section h3 {
+    color: green;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+}
+.product-item {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.product-image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border-radius: 3px;
+    background-color: #eee; 
+}
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.product-image img:hover {
+    transform: scale(1.05);
+}
+.product-item h4 {
+    color: #2980b9;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+.product-item p {
+    color: #555;
+    line-height: 1.5;
+}
+@media (max-width: 768px) {
+    .product-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .product-item {
+        max-width: 100%;
+        width: 90%;
+    }
+}

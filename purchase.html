@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Purchase Products - Mukwano Enterprise</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            text-align: center;
+            background-color: #4c7706;
+            color: white;
+            padding: 15px;
+            margin: 0;
+        }
+        .nav-menu {
+            background-color: #80b407;
+            padding: 10px;
+            text-align: center;
+        }
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+        h2 {
+            text-align: center;
+            color: #519c0a;
+            margin-top: 20px;
+        }
+        .purchase-container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .product-list {
+            margin-bottom: 20px;
+        }
+        .product-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        .product-info {
+            flex: 1;
+        }
+        .product-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        input[type="number"] {
+            width: 60px;
+            padding: 5px;
+        }
+        .total-section {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e8f4f8;
+            border-radius: 5px;
+            text-align: center;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        .checkout-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #88bdf3;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .checkout-btn:hover {
+            background-color: #1071d1;
+        }
+        footer {
+            color: rgb(199, 10, 10);
+        }
+    </style>
+</head>
+<body>
+    <h1>Mukwano Enterprise&copy;</h1>
+    <div class="nav-menu">
+        <a href="HOME PAGE.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+        <a href="SALES.html" class="nav-link">Sales</a>
+        <a href="purchase.html" class="nav-link">Purchase Product</a>
+        <a href="testimonials.html" class="nav-link">Testimonials</a>
+    </div>
+    
+    <h2>Purchase Products</h2>
+    
+    <div class="purchase-container">
+        <p>Select the products you want to buy and enter quantities:</p>
+        
+        <div class="product-list" id="product-list">
+            <!-- Products will be added here by JavaScript -->
+        </div>
+        
+        <div class="total-section">
+            Total Amount: <span id="total-amount">0</span> UGX
+        </div>
+        
+        <button class="checkout-btn" id="checkout-btn">Place Order</button>
+    </div>
+    
+    <footer>
+        <ol>
+            <li>SSEBALINNYA ENOCK       2025-B221-30975</li>
+            <li>NABUTINDE SCOVIA        2025-B072-31991</li>
+            <li>KYOBE BRIAN             2025-B221-33211</li>
+            <li>NAKAWUKA GLORIA         2025-B221-32006</li>
+            <li>OKOT DENIS              2025-B221-32005</li>
+        </ol>
+    </footer>
+
+    <script src="purchase.js"></script>
+</body>
+</html>
